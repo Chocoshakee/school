@@ -1,0 +1,8 @@
+{
+  "name": "ប្រព័ន្ធគ្រប់គ្រងសាលាបឋមសិក្សា គំរូសន្តិភាព",
+  "description": "កម្មវិធីគ្រប់គ្រងជីវប្រវត្តិសិស្ស ពិន្ទុតាមមុខវិជ្ជា តារាងចំណាត់ថ្នាក់សិស្ស តារាងកិត្តិយស A4 និង Google Sheets ជាភាសាខ្មែរ",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Khmer School Sheets Manager",
+  "description": "Create and manage Cambodian primary school workbooks in Google Sheets with live data sync and ready-to-deploy Apps Script + HTML management tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

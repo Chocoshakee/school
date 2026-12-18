@@ -1,0 +1,396 @@
+@import "tailwindcss";
+
+@layer base {
+  *, *::before, *::after {
+    font-family: 'Battambang', 'Noto Sans Khmer', sans-serif;
+    scrollbar-width: thin;
+    scrollbar-color: #94a3b8 #f1f5f9;
+  }
+
+  *::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: #f1f5f9;
+    border-radius: 9999px;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background: #94a3b8;
+    border-radius: 9999px;
+    border: 2px solid #f1f5f9;
+  }
+
+  *::-webkit-scrollbar-thumb:hover {
+    background: #64748b;
+  }
+
+  html, body, #root {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: clip;
+    font-family: 'Battambang', 'Noto Sans Khmer', sans-serif;
+    font-weight: 400;
+    background-color: #f4f7fb;
+    color: #0f172a;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Battambang', 'Noto Sans Khmer', sans-serif;
+    font-weight: 700;
+  }
+
+  button, input, select, textarea, code, pre, p, span, td, div {
+    font-family: 'Battambang', 'Noto Sans Khmer', sans-serif;
+  }
+
+  strong, .font-bold, .font-khmer-bold {
+    font-weight: 700 !important;
+  }
+
+  th, .font-semibold {
+    font-weight: 500 !important;
+  }
+
+  .tabular-num, .font-mono-num {
+    font-family: 'Battambang', 'Noto Sans Khmer', sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .font-khmer-moul {
+    font-family: 'Battambang', 'Noto Sans Khmer', sans-serif !important;
+    font-weight: 700 !important;
+  }
+
+  .font-khmer-siemreap {
+    font-family: 'Battambang', 'Noto Sans Khmer', sans-serif !important;
+    font-weight: 400 !important;
+  }
+
+  pre code, .code-block {
+    font-family: 'Battambang', sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes panelEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.992);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes modalPop {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes symbolFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-2.5px);
+  }
+}
+
+@keyframes symbolPulseGlow {
+  0%, 100% {
+    filter: drop-shadow(0 0 0 rgba(217, 119, 6, 0));
+    transform: scale(1);
+  }
+  50% {
+    filter: drop-shadow(0 0 6px rgba(245, 158, 11, 0.45));
+    transform: scale(1.07);
+  }
+}
+
+@keyframes symbolTwinkle {
+  0%, 100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 0.92;
+  }
+  50% {
+    transform: scale(1.14) rotate(8deg);
+    opacity: 1;
+  }
+}
+
+@keyframes symbolWiggle {
+  0%, 100% {
+    transform: rotate(0deg) scale(1);
+  }
+  25% {
+    transform: rotate(-8deg) scale(1.08);
+  }
+  75% {
+    transform: rotate(8deg) scale(1.08);
+  }
+}
+
+@keyframes symbolBounceSoft {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-3px) scale(1.05);
+  }
+}
+
+.animate-panel-enter {
+  animation: panelEnter 170ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-modal-pop {
+  animation: modalPop 160ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.emblem-logo-fx {
+  animation: none;
+  transition: none;
+  filter: none;
+}
+
+.emblem-logo-fx:hover {
+  transform: none;
+  filter: none;
+}
+
+.symbol-trophy-fx {
+  animation: symbolPulseGlow 2.4s ease-in-out infinite;
+}
+
+.symbol-spark-fx {
+  animation: symbolTwinkle 2.2s ease-in-out infinite;
+}
+
+.symbol-float-fx {
+  animation: symbolFloat 3s ease-in-out infinite;
+}
+
+.symbol-wiggle-fx {
+  animation: symbolWiggle 2.8s ease-in-out infinite;
+}
+
+.symbol-bounce-fx {
+  animation: symbolBounceSoft 2.2s ease-in-out infinite;
+}
+
+.symbol-pulse-fx {
+  animation: symbolPulseGlow 2.2s ease-in-out infinite;
+}
+
+.nav-item-interactive.is-active-nav svg {
+  animation: symbolBounceSoft 2.4s ease-in-out infinite;
+}
+
+.nav-item-interactive:hover svg {
+  animation: symbolWiggle 420ms ease-in-out;
+}
+
+.card-interactive {
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card-interactive:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px -10px rgba(29, 78, 216, 0.14),
+              0 4px 10px -6px rgba(15, 23, 42, 0.06);
+  border-color: #bfdbfe;
+}
+
+.nav-item-interactive {
+  transition: background-color 150ms ease,
+              border-color 150ms ease,
+              box-shadow 150ms ease,
+              transform 150ms ease;
+}
+
+.nav-item-interactive svg {
+  transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.nav-item-interactive:hover svg {
+  transform: scale(1.14) rotate(-5deg);
+}
+
+.btn-press {
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1),
+              background-color 150ms ease,
+              border-color 150ms ease,
+              color 150ms ease,
+              box-shadow 150ms ease;
+}
+
+.btn-press svg {
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-press:hover:not(:disabled) svg {
+  transform: scale(1.14) translateY(-0.5px);
+}
+
+.btn-press:hover:not(:disabled) {
+  box-shadow: 0 4px 12px -4px rgba(15, 23, 42, 0.12);
+}
+
+.btn-press:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.row-interactive {
+  transition: background-color 140ms ease;
+}
+
+.row-interactive:hover {
+  background-color: rgba(239, 246, 255, 0.65);
+}
+
+.icon-badge-hover {
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 200ms ease;
+}
+
+.icon-badge-hover svg {
+  transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card-interactive:hover .icon-badge-hover {
+  transform: scale(1.1) rotate(-3deg);
+  box-shadow: 0 4px 10px -2px rgba(29, 78, 216, 0.2);
+}
+
+.card-interactive:hover .icon-badge-hover svg {
+  transform: scale(1.08);
+}
+
+.sidebar-vertical-scroll {
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-panel-enter,
+  .animate-modal-pop,
+  .emblem-logo-fx,
+  .symbol-trophy-fx,
+  .symbol-spark-fx,
+  .symbol-float-fx,
+  .symbol-wiggle-fx,
+  .symbol-bounce-fx,
+  .symbol-pulse-fx,
+  .nav-item-interactive.is-active-nav svg,
+  .nav-item-interactive:hover svg {
+    animation: none;
+  }
+  .card-interactive,
+  .nav-item-interactive,
+  .nav-item-interactive svg,
+  .btn-press,
+  .btn-press svg,
+  .row-interactive,
+  .icon-badge-hover,
+  .icon-badge-hover svg {
+    transition: none;
+  }
+  .card-interactive:hover,
+  .card-interactive:hover .icon-badge-hover,
+  .nav-item-interactive:hover svg,
+  .btn-press:hover:not(:disabled) svg {
+    transform: none;
+  }
+}
+
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+#a4-print-overlay {
+  display: none;
+}
+
+@media print {
+  html, body {
+    background: #ffffff !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .animate-panel-enter {
+    animation: none !important;
+    transform: none !important;
+  }
+
+  main {
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: none !important;
+  }
+
+  .honor-a4-print-root {
+    position: fixed !important;
+    inset: 0 !important;
+    margin: 0 auto !important;
+    width: 210mm !important;
+    height: 297mm !important;
+    max-width: none !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    overflow: hidden !important;
+    page-break-after: avoid !important;
+  }
+
+  .honor-photo-4x6 {
+    width: 4cm !important;
+    height: 6cm !important;
+  }
+
+  body.has-a4-print-overlay #root {
+    display: none !important;
+  }
+
+  body.has-a4-print-overlay #a4-print-overlay {
+    display: flex !important;
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    align-items: center !important;
+    justify-content: center !important;
+    background: #ffffff !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    z-index: 99999 !important;
+  }
+
+  body.has-a4-print-overlay #a4-print-overlay img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    display: block !important;
+  }
+}

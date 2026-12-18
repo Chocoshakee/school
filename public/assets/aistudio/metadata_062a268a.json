@@ -1,0 +1,8 @@
+{
+  "name": "ប្រព័ន្ធគ្រប់គ្រងសាលាបឋមសិក្សា",
+  "description": "កម្មវិធីគ្រប់គ្រងថ្នាក់រៀន សិស្ស ពិន្ទុ វត្តមាន និងសន្លឹក Google Sheets ជាភាសាខ្មែរជាមួយ Code.gs និង HTML",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
